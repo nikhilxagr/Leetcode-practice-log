@@ -4,6 +4,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 
@@ -31,12 +32,12 @@ _Passionate Problem Solver | Algorithm Enthusiast | Software Developer_
 <tr>
 <td align="center" style="background-color: #00B8A9;">
 <h3>🟢 Easy</h3>
-<h1>70</h1>
+<h1>93</h1>
 <p>Problems Solved</p>
 </td>
 <td align="center" style="background-color: #FFA116;">
 <h3>🟡 Medium</h3>
-<h1>14</h1>
+<h1>26</h1>
 <p>Problems Solved</p>
 </td>
 <td align="center" style="background-color: #EF4743;">
@@ -46,7 +47,7 @@ _Passionate Problem Solver | Algorithm Enthusiast | Software Developer_
 </td>
 <td align="center" style="background-color: #FFA116;">
 <h3>📈 Total</h3>
-<h1>84</h1>
+<h1>119</h1>
 <p>Problems Solved</p>
 </td>
 </tr>
@@ -55,9 +56,9 @@ _Passionate Problem Solver | Algorithm Enthusiast | Software Developer_
 ### 📈 Progress Bar
 
 ```
-Overall: ███████░░░░░░░░░░░░░ 84/200 (42%)
-Easy:    ██████████████░░░░░░ 70/50  (140%)
-Medium:  ░░░░░░░░░░░░░░░░░░░░ 14/100 (14%)
+Difficulty folders: ████████████░░░░░░░░ 119 problems
+Easy:    ███████████████████░ 93
+Medium:  █████░░░░░░░░░░░░░░░ 26
 Hard:    ░░░░░░░░░░░░░░░░░░░░ 0/50   (0%)
 ```
 
@@ -90,38 +91,39 @@ This comprehensive collection documents my journey in mastering Data Structures 
 ```
 📦 Leetcode-Practice-Log/
 │
-├── 📂 EASY/                      # 70 Problems ✅
+├── 📂 EASY/                      # 93 Python solutions ✅
 │   ├── 📄 0001_Two_Sum.py
-│   ├── 📄 0013_Roman_to_Integer.py
-│   ├── 📄 0014_Longest_Common_Prefix.py
-│   ├── 📄 0020_Valid_Parentheses.py
-│   ├── 📄 0026_Remove_Duplicates.py
-│   ├── 📄 0027_Remove_Element.py
-│   ├── 📄 0028_Find_Index.py
-│   ├── 📄 0035_Search_Insert_position.py
-│   ├── 📄 0058_Length_of_Last_Word.py
-│   ├── 📄 0066_Plus_One.py
-│   ├── 📄 0088_Merge_Sorted_Array.py
-│   ├── 📄 0118_Pascals_Triangle.py
-│   ├── 📄 0119_Pascals_Triangle_II.py
-│   ├── 📄 0121_Best_Time_to_Buy_Sell_Stock.py
-│   ├── 📄 0125_Valid_Palindrome.py
-│   ├── 📄 0136_Single_Number.py
-│   ├── 📄 0169_Majority_Element.py
-│   ├── 📄 0217_Contains_Duplicate.py
-│   ├── 📄 0268_Missing_Number.py
-│   ├── 📄 0283_Move_Zeroes.py
-│   ├── 📄 0349_Intersection_of_Arrays.py
+│   └── 📄 ... (93 solutions)
+│
+├── 📂 MEDIUM/                    # 26 Python solutions
+│   └── 📄 ... (26 solutions)
+│
+├── 📂 HARD/                      # 0 solutions
 │   └── 📄 0000_WHAT.md
 │
-├── 📂 MEDIUM/                    # 14 Problems
-│   └── 📄 0000_WHAT.md
+├── 📂 30 Days Of Javascript Solution/ # 16 JavaScript solutions
+│   └── 📄 ... (16 solutions)
 │
-├── 📂 HARD/                      # 0 Problems
-│   └── 📄 0000_WHAT.md
+├── 📂 ChaiCode DSA Series/       # 21 Python solutions
+│   ├── 📂 01_Arrays_Question/
+│   └── 📂 02_String_Question/
+│
+├── 📂 Weekly Contest/            # 4 contest solutions
+│   └── 📂 WC 498/
 │
 └── 📄 README.md
 ```
+
+### 📁 Solution Collections
+
+| Folder | Contents |
+| :--- | :--- |
+| [`EASY`](./EASY/) | 93 Easy-level Python solutions |
+| [`MEDIUM`](./MEDIUM/) | 26 Medium-level Python solutions |
+| [`HARD`](./HARD/) | Placeholder for future Hard-level solutions |
+| [`30 Days Of Javascript Solution`](./30%20Days%20Of%20Javascript%20Solution/) | 16 JavaScript solutions from the LeetCode 30 Days of JavaScript challenge |
+| [`ChaiCode DSA Series`](./ChaiCode%20DSA%20Series/) | 21 Python solutions organized by arrays and strings |
+| [`Weekly Contest`](./Weekly%20Contest/) | 4 solutions from Weekly Contest 498 |
 
 ---
 
@@ -129,7 +131,7 @@ This comprehensive collection documents my journey in mastering Data Structures 
 
 <div align="center">
 
-### 🟢 Easy Level Problems (70/50)
+### 🟢 Easy Level Problems (93)
 
 <table>
 <thead>
@@ -316,19 +318,19 @@ This comprehensive collection documents my journey in mastering Data Structures 
 
 ---
 
-### 🟡 Medium Level Problems (14/100)
+### 🟡 Medium Level Problems (26)
 
 <p align="center">
-<img src="https://img.shields.io/badge/Coming_Soon-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Coming Soon"/>
+<img src="https://img.shields.io/badge/Active-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Active"/>
 </p>
 
-**Ready to tackle Medium problems!** 💪
+**More Medium problems are being added regularly.** 💪
 
 📁 [View Medium Folder](./MEDIUM/)
 
 ---
 
-### 🔴 Hard Level Problems (0/50)
+### 🔴 Hard Level Problems (0)
 
 <p align="center">
 <img src="https://img.shields.io/badge/Coming_Soon-EF4743?style=for-the-badge&logo=leetcode&logoColor=white" alt="Coming Soon"/>
@@ -349,11 +351,12 @@ This comprehensive collection documents my journey in mastering Data Structures 
 ### 🏆 Overall Progress
 
 ```
-🟢 Easy:    ██████████████░░░░░░ 70/50  (140%)
-🟡 Medium: ░░░░░░░░░░░░░░░░░░░░ 14/100 (14%)
+🟢 Easy:    ███████████████████░ 93
+🟡 Medium:  █████░░░░░░░░░░░░░░░ 26
 🔴 Hard:   ░░░░░░░░░░░░░░░░░░░░ 0/50  (0%)
 ───────────────────────────────────────
-📊 Total:   ██░░░░░░░░░░░░░░░░░░ 84/200 (42%)
+📊 Difficulty folders: 119 solutions
+📚 All collections: 160 solutions
 ```
 
 ### 📊 Topics Breakdown
@@ -405,6 +408,7 @@ This comprehensive collection documents my journey in mastering Data Structures 
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -449,11 +453,20 @@ cd Leetcode-practice-log
 # Easy problems
 cd EASY
 
-# Medium problems (coming soon)
+# Medium problems
 cd MEDIUM
 
-# Hard problems (coming soon)
+# Hard problems
 cd HARD
+
+# JavaScript solutions
+cd "30 Days Of Javascript Solution"
+
+# ChaiCode DSA Series
+cd "ChaiCode DSA Series"
+
+# Weekly Contest solutions
+cd "Weekly Contest"
 ```
 
 ---
@@ -464,8 +477,8 @@ cd HARD
 
 | Goal                     | Target | Current | Status | Progress |
 | :----------------------- | :----: | :-----: | :----: | :------: |
-| Complete Easy Problems   |   50   |   70    |   ✅   |   140%   |
-| Complete Medium Problems |  100   |   14    |   🔄   |    14%   |
+| Complete Easy Problems   |   50   |   93    |   ✅   |   186%   |
+| Complete Medium Problems |  100   |   26    |   🔄   |    26%   |
 | Complete Hard Problems   |   50   |    0    |   ⏳   |    0%    |
 | Master All Patterns      |   15   |    5    |   🔄   |   33%    |
 | Complete Blind 75        |   75   |    8    |   🔄   |   10%    |
